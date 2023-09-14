@@ -1,1 +1,1 @@
-![TEST_GURU](https://github.com/Eduard-Gimaev/test-guru/assets/88774276/7bc00253-90d7-4c24-a2b4-488149f442d6)
+![TEST-GURU](https://github.com/Eduard-Gimaev/test-guru/assets/88774276/68603c5c-a7e6-4115-94ef-f6e77194aa6f)
